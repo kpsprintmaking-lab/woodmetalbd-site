@@ -63,3 +63,10 @@ Tick "পুরাতন শোরুমের সেলে দেখান" on 
 price in "আগের দাম" and the sale price in "দাম"). Sale products get a "সেল" badge (no percentages, by request),
 show on `/sale/` and in a yellow strip on the home page, and a "সেল" link appears in
 the menu. With no sale products all of that disappears by itself.
+
+December 2026, Central Road showroom relocation sale: `migrations/0005_relocation_sale.sql` adds the 7
+display pieces that were not on the site (bed 510, bench 1213, crockery shelf 182, reading table 1129,
+sofa sets 548, 568, 571; new categories "benches" and "reading-tables") and puts all 16 display pieces
+on sale. Run it once on D1 after deploying:
+`npx wrangler d1 execute woodmetal-leads --remote --file migrations/0005_relocation_sale.sql`.
+A product with no price yet shows "দাম জানতে কল করুন" instead of a price.

@@ -178,7 +178,8 @@
     "h": 1000
    }
   ],
-  "old_id": 152
+  "old_id": 152,
+  "sale": true
  },
  {
   "slug": "almirah-346",
@@ -1618,7 +1619,8 @@
     "h": 1000
    }
   ],
-  "old_id": 436
+  "old_id": 436,
+  "sale": true
  },
  {
   "slug": "bookshelf-1009",
@@ -2156,7 +2158,8 @@
     "h": 667
    }
   ],
-  "old_id": 480
+  "old_id": 480,
+  "sale": true
  },
  {
   "slug": "dining-set-61",
@@ -2440,7 +2443,8 @@
     "h": 1000
    }
   ],
-  "old_id": 513
+  "old_id": 513,
+  "sale": true
  },
  {
   "slug": "crockery-shelf-157",
@@ -2719,7 +2723,8 @@
     "h": 1000
    }
   ],
-  "old_id": 598
+  "old_id": 598,
+  "sale": true
  },
  {
   "slug": "dressing-table-718",
@@ -2849,7 +2854,8 @@
     "h": 1000
    }
   ],
-  "old_id": 614
+  "old_id": 614,
+  "sale": true
  },
  {
   "slug": "dressing-table-725",
@@ -3783,7 +3789,8 @@
     "h": 1000
    }
   ],
-  "old_id": 715
+  "old_id": 715,
+  "sale": true
  },
  {
   "slug": "tv-shelf-816",
@@ -3981,7 +3988,8 @@
     "h": 667
    }
   ],
-  "old_id": 730
+  "old_id": 730,
+  "sale": true
  },
  {
   "slug": "shoe-rack-914",
@@ -4402,7 +4410,8 @@
     "h": 667
    }
   ],
-  "old_id": 842
+  "old_id": 842,
+  "sale": true
  },
  {
   "slug": "wardrobe-236",
@@ -4545,5 +4554,180 @@
    }
   ],
   "old_id": 863
+ },
+ {
+  "slug": "bed-510",
+  "cat": "beds",
+  "model": "510",
+  "code": "BD-510",
+  "sku": "WM-Bed-510",
+  "price": null,
+  "regular_price": null,
+  "size": "",
+  "wood": "Pine",
+  "polishes": [
+   "Light Brown",
+   "Walnut",
+   "Ash"
+  ],
+  "images": [
+   {
+    "src": "/img/p/bed-510-1.webp",
+    "sm": "/img/p/bed-510-1-sm.webp",
+    "w": 1000,
+    "h": 1000
+   }
+  ],
+  "sale": true
+ },
+ {
+  "slug": "bench-1213",
+  "cat": "benches",
+  "model": "1213",
+  "code": "BN-1213",
+  "sku": "WM-BN-1213",
+  "price": null,
+  "regular_price": null,
+  "size": "",
+  "wood": "Pine",
+  "polishes": [
+   "Light Brown",
+   "Walnut",
+   "Ash"
+  ],
+  "images": [
+   {
+    "src": "/img/p/bench-1213-1.webp",
+    "sm": "/img/p/bench-1213-1-sm.webp",
+    "w": 1000,
+    "h": 1000
+   }
+  ],
+  "sale": true
+ },
+ {
+  "slug": "crockery-shelf-182",
+  "cat": "crockery-shelves",
+  "model": "182",
+  "code": "CRS 182",
+  "sku": "WM-CRS-182",
+  "price": null,
+  "regular_price": null,
+  "size": "",
+  "wood": "Pine",
+  "polishes": [
+   "Light Brown",
+   "Walnut",
+   "Ash"
+  ],
+  "images": [
+   {
+    "src": "/img/p/crockery-shelf-182-1.webp",
+    "sm": "/img/p/crockery-shelf-182-1-sm.webp",
+    "w": 1000,
+    "h": 1000
+   }
+  ],
+  "sale": true
+ },
+ {
+  "slug": "reading-table-1129",
+  "cat": "reading-tables",
+  "model": "1129",
+  "code": "RT-1129",
+  "sku": "WM-RT-1129",
+  "price": null,
+  "regular_price": null,
+  "size": "",
+  "wood": "Pine",
+  "polishes": [
+   "Light Brown",
+   "Walnut",
+   "Ash"
+  ],
+  "images": [
+   {
+    "src": "/img/p/reading-table-1129-1.webp",
+    "sm": "/img/p/reading-table-1129-1-sm.webp",
+    "w": 1000,
+    "h": 1000
+   }
+  ],
+  "sale": true
+ },
+ {
+  "slug": "sofa-548",
+  "cat": "sofas",
+  "model": "548",
+  "code": "SS-548",
+  "sku": "WM-SS-548",
+  "price": null,
+  "regular_price": null,
+  "size": "Standard",
+  "wood": "Pine",
+  "polishes": [
+   "Light Brown",
+   "Walnut",
+   "Ash"
+  ],
+  "images": [
+   {
+    "src": "/img/p/sofa-548-1.webp",
+    "sm": "/img/p/sofa-548-1-sm.webp",
+    "w": 1000,
+    "h": 1000
+   }
+  ],
+  "sale": true
+ },
+ {
+  "slug": "sofa-568",
+  "cat": "sofas",
+  "model": "568",
+  "code": "SS-568",
+  "sku": "WM-SS-568",
+  "price": null,
+  "regular_price": null,
+  "size": "Standard",
+  "wood": "Pine",
+  "polishes": [
+   "Light Brown",
+   "Walnut",
+   "Ash"
+  ],
+  "images": [
+   {
+    "src": "/img/p/sofa-568-1.webp",
+    "sm": "/img/p/sofa-568-1-sm.webp",
+    "w": 1000,
+    "h": 1000
+   }
+  ],
+  "sale": true
+ },
+ {
+  "slug": "sofa-571",
+  "cat": "sofas",
+  "model": "571",
+  "code": "SS-571",
+  "sku": "WM-SS-571",
+  "price": null,
+  "regular_price": null,
+  "size": "Standard",
+  "wood": "Pine",
+  "polishes": [
+   "Light Brown",
+   "Walnut",
+   "Ash"
+  ],
+  "images": [
+   {
+    "src": "/img/p/sofa-571-1.webp",
+    "sm": "/img/p/sofa-571-1-sm.webp",
+    "w": 1000,
+    "h": 1000
+   }
+  ],
+  "sale": true
  }
 ]

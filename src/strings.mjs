@@ -27,6 +27,10 @@ export const CATEGORIES = [
     blurb: { en: 'Glass-fronted crockery shelves to show off your best dishes.', bn: 'কাঁচের দরজার ক্রোকারিজ শেলফ, প্রিয় বাসনপত্র সাজিয়ে রাখুন।' } },
   { slug: 'corner-shelves', en: 'Corner shelves', bn: 'কর্নার শেলফ', one: { en: 'Corner shelf', bn: 'কর্নার শেলফ' },
     blurb: { en: 'Corner shelves that use every bit of space.', bn: 'ঘরের কোণও কাজে লাগানোর কর্নার শেলফ।' } },
+  { slug: 'benches', en: 'Benches', bn: 'বেঞ্চ', one: { en: 'Bench', bn: 'বেঞ্চ' },
+    blurb: { en: 'Wooden benches with cushions for the veranda, hall or living room.', bn: 'বারান্দা, হলরুম বা বসার ঘরের জন্য কুশনসহ কাঠের বেঞ্চ।' } },
+  { slug: 'reading-tables', en: 'Reading tables', bn: 'রিডিং টেবিল', one: { en: 'Reading table', bn: 'রিডিং টেবিল' },
+    blurb: { en: 'Reading tables with shelves for books, study and work.', bn: 'বই রাখার তাকসহ রিডিং টেবিল, পড়াশোনা আর কাজের জন্য।' } },
   { slug: 'shoe-racks', en: 'Shoe racks', bn: 'জুতার র‍্যাক', one: { en: 'Shoe rack', bn: 'জুতার র‍্যাক' },
     blurb: { en: 'Neat wooden shoe racks for the entrance.', bn: 'দরজার পাশে গোছানো কাঠের জুতার র‍্যাক।' } },
 ];
