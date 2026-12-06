@@ -371,6 +371,11 @@ textarea.field { resize: vertical; }
 .nav-sale { background: var(--yellow); color: var(--black) !important; border-radius: 999px; padding: 4px 14px !important; font-weight: 700; }
 .card-img { position: relative; }
 .sale-tag { position: absolute; top: 10px; left: 10px; z-index: 1; background: var(--black); color: var(--yellow); font-weight: 700; font-size: 14px; padding: 3px 10px; border-radius: 999px; }
+.sale-price { display: inline-flex; align-items: center; gap: 6px; background: linear-gradient(90deg, var(--gold), var(--yellow) 50%, var(--gold)); background-size: 200% 100%; color: var(--black); font-weight: 700; font-size: 15px; line-height: 1.2; padding: 5px 12px; border-radius: 999px; box-shadow: 0 2px 6px rgba(0,0,0,.15); animation: sale-shine 3s linear infinite; }
+.sale-price::before { content: "★"; font-size: .9em; }
+.sale-price.big { font-size: 24px; padding: 8px 20px; font-family: var(--head); }
+@keyframes sale-shine { to { background-position: -200% 0; } }
+@media (prefers-reduced-motion: reduce) { .sale-price { animation: none; } }
 .card-price s, .price-box s { color: var(--grey); font-weight: 400; font-size: .85em; }
 .sale-strip { background: var(--yellow); padding: 40px 0; }
 .sale-strip .card { border-color: transparent; }
