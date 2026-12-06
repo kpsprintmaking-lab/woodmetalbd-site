@@ -35,9 +35,11 @@ const pName = (lang, p) => `${catBySlug[p.cat].one[lang]} ${num(lang, p.model)}`
 const productsIn = (cat) => products.filter((p) => p.cat === cat);
 // Clearance sale: products marked "sale" in /admin (old showroom pieces).
 const saleItems = () => products.filter((p) => p.sale);
+// Sale products show no price, only an "attractive sale" badge (by request).
+const salePrice = (lang, big) => `<span class="sale-price${big ? ' big' : ''}">${SALE[lang].price}</span>`;
 const SALE = {
-  bn: { nav: 'সেল', title: 'সেন্ট্রাল রোড শোরুম স্থানান্তর সেল', badge: 'শোরুম স্থানান্তর সেল', deal: 'আকর্ষণীয় মূল্য ছাড়', sub: 'সেন্ট্রাল রোডের শোরুম স্থানান্তর উপলক্ষে ডিসপ্লে ফার্নিচারে আকর্ষণীয় ছাড়, অর্ডারের ৪৮ ঘণ্টার মধ্যে ডেলিভারি। প্রতিটা মাত্র একটা করে আছে, আগে এলে আগে পাবেন।', see: 'সেলের সব ফার্নিচার দেখুন', none: 'এই মুহূর্তে কোনো সেল চলছে না। নতুন ফার্নিচার দেখুন।', rules: ['প্রতিটা ডিজাইন মাত্র ১টা করে, যেমন আছে তেমন অবস্থায়।', 'শোরুমে এসে নিজে দেখে নিতে পারেন।', 'আগে অগ্রিম দিলে আগে বুকিং।', 'অর্ডার কনফার্মের ৪৮ ঘণ্টার মধ্যে ডেলিভারি।', 'সেলের দাম শুধু স্টক থাকা পর্যন্ত।'], wa: (name, code, u) => `আসসালামু আলাইকুম, শোরুম স্থানান্তর সেলের ${name} (কোড: ${code}) এখনো আছে কি?\n${u}`, waAll: 'আসসালামু আলাইকুম, সেন্ট্রাল রোড শোরুম স্থানান্তর সেল সম্পর্কে জানতে চাই।', off: 'ছাড়', left: 'মাত্র ১টা' },
-  en: { nav: 'Sale', title: 'Central Road showroom relocation sale', badge: 'Showroom relocation sale', deal: 'Special discount prices', sub: 'Our Central Road showroom is moving: display furniture at attractive discounts, delivered within 48 hours of your order. Only one of each, first come first served.', see: 'See all sale furniture', none: 'No sale is running right now. See our furniture.', rules: ['One piece of each design, sold as is.', 'Come to the showroom and see it yourself.', 'First to pay the advance gets it.', 'Delivery within 48 hours of order confirmation.', 'Sale prices while stock lasts.'], wa: (name, code, u) => `Hello, is the showroom relocation sale ${name} (code: ${code}) still available?\n${u}`, waAll: 'Hello, I would like to know about the Central Road showroom relocation sale.', off: 'off', left: 'Only 1' },
+  bn: { nav: 'সেল', title: 'সেন্ট্রাল রোড শোরুম স্থানান্তর সেল', badge: 'শোরুম স্থানান্তর সেল', deal: 'আকর্ষণীয় মূল্য ছাড়', sub: 'সেন্ট্রাল রোডের শোরুম স্থানান্তর উপলক্ষে ডিসপ্লে ফার্নিচারে আকর্ষণীয় ছাড়, অর্ডারের ৪৮ ঘণ্টার মধ্যে ডেলিভারি। প্রতিটা মাত্র একটা করে আছে, আগে এলে আগে পাবেন।', see: 'সেলের সব ফার্নিচার দেখুন', none: 'এই মুহূর্তে কোনো সেল চলছে না। নতুন ফার্নিচার দেখুন।', rules: ['প্রতিটা ডিজাইন মাত্র ১টা করে, যেমন আছে তেমন অবস্থায়।', 'শোরুমে এসে নিজে দেখে নিতে পারেন।', 'আগে অগ্রিম দিলে আগে বুকিং।', 'অর্ডার কনফার্মের ৪৮ ঘণ্টার মধ্যে ডেলিভারি।', 'সেলের দাম শুধু স্টক থাকা পর্যন্ত।'], wa: (name, code, u) => `আসসালামু আলাইকুম, শোরুম স্থানান্তর সেলের ${name} (কোড: ${code}) এখনো আছে কি?\n${u}`, waAll: 'আসসালামু আলাইকুম, সেন্ট্রাল রোড শোরুম স্থানান্তর সেল সম্পর্কে জানতে চাই।', off: 'ছাড়', left: 'মাত্র ১টা', price: 'আকর্ষণীয় সেল', ask: 'সেলের দাম জানতে কল বা WhatsApp করুন।' },
+  en: { nav: 'Sale', title: 'Central Road showroom relocation sale', badge: 'Showroom relocation sale', deal: 'Special discount prices', sub: 'Our Central Road showroom is moving: display furniture at attractive discounts, delivered within 48 hours of your order. Only one of each, first come first served.', see: 'See all sale furniture', none: 'No sale is running right now. See our furniture.', rules: ['One piece of each design, sold as is.', 'Come to the showroom and see it yourself.', 'First to pay the advance gets it.', 'Delivery within 48 hours of order confirmation.', 'Sale prices while stock lasts.'], wa: (name, code, u) => `Hello, is the showroom relocation sale ${name} (code: ${code}) still available?\n${u}`, waAll: 'Hello, I would like to know about the Central Road showroom relocation sale.', off: 'off', left: 'Only 1', price: 'Attractive sale', ask: 'Call or WhatsApp us for the sale price.' },
 };
 
 const ICON = {
@@ -175,7 +177,7 @@ function productCard(lang, p) {
     <span class="eyebrow">${catBySlug[p.cat].one[lang]}</span>
     <h3 class="card-title"><a href="${link}">${esc(name)}</a></h3>
     ${p.size ? `<span class="card-spec">${esc(p.size)} · ${WOOD[p.wood]?.[lang] ?? p.wood}</span>` : ''}
-    <span class="card-price">${money(lang, p.price)}${p.sale && p.regular_price ? ` <s>${money(lang, p.regular_price)}</s>` : ''}</span>
+    <span class="card-price">${p.sale ? salePrice(lang) : money(lang, p.price)}</span>
     <div class="card-actions">
       <a class="btn btn-wa btn-sm" href="${wa(p.sale ? SALE[lang].wa(name, p.code, pageUrl) : t.waProduct(name, p.code, pageUrl))}">${ICON.wa}<span>${t.askPrice}</span></a>
       <a class="btn btn-outline btn-sm" href="${link}">${t.details}</a>
@@ -451,9 +453,10 @@ ${breadcrumbs(lang, [['/', t.home], [`/furniture/${c.slug}/`, c[lang]], [pathnam
     <p class="lead">${c.blurb[lang]}</p>
     ${p.sale ? `<a class="sale-note" href="${url(lang, '/sale/')}"><b>${SALE[lang].badge} · ${SALE[lang].deal}</b><span>${p.sale_note ? esc(p.sale_note) : SALE[lang].rules[0]}</span></a>` : ''}
     <div class="price-box">
-      <span class="price">${money(lang, p.price)}</span>
+      ${p.sale ? `${salePrice(lang, true)}
+      <span class="muted">${SALE[lang].ask}</span>` : `<span class="price">${money(lang, p.price)}</span>
       ${p.regular_price ? `<s>${money(lang, p.regular_price)}</s>` : ''}
-      <span class="muted">${t.priceNote}</span>
+      <span class="muted">${t.priceNote}</span>`}
     </div>
     <div class="polish-pick">
       <span>${t.polishPick}: <strong id="polish-name">${POLISH[p.polishes[0]]?.[lang] ?? ''}</strong></span>
@@ -489,9 +492,9 @@ ${related.length ? `<section class="wrap section"><div class="section-head"><h2>
     '@context': 'https://schema.org', '@type': 'Product', name: pName('en', p), sku: p.sku, mpn: p.code,
     image: p.images.map((i) => cfg.siteUrl + i.src), description: c.blurb.en, brand: { '@type': 'Brand', name: 'Wood Metal' },
     material: p.wood, size: p.size || undefined,
-    ...(p.price > 0 ? { offers: { '@type': 'Offer', priceCurrency: 'BDT', price: p.price, availability: 'https://schema.org/MadeToOrder', url: pageUrl } } : {}),
+    ...(p.price > 0 && !p.sale ? { offers: { '@type': 'Offer', priceCurrency: 'BDT', price: p.price, availability: 'https://schema.org/MadeToOrder', url: pageUrl } } : {}),
   };
-  return layout({ lang, pathname, title: `${name} (${p.code})`, description: `${name}: ${c.blurb[lang]} ${p.size ? t.size + ': ' + p.size + '.' : ''}`, body, image: p.images[0].src, imageMeta: { w: p.images[0].w, h: p.images[0].h, alt: name }, ogType: 'product', price: p.price > 0 ? p.price : null, jsonld });
+  return layout({ lang, pathname, title: `${name} (${p.code})`, description: `${name}: ${c.blurb[lang]} ${p.size ? t.size + ': ' + p.size + '.' : ''}`, body, image: p.images[0].src, imageMeta: { w: p.images[0].w, h: p.images[0].h, alt: name }, ogType: 'product', price: p.price > 0 && !p.sale ? p.price : null, jsonld });
 }
 
 function customPage(lang) {
